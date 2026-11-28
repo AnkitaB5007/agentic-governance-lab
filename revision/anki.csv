@@ -1,0 +1,6 @@
+#separator:semicolon
+#columns:front;back;tags
+"Is an AI system that prices motor insurance high-risk under EU AI Act Annex III?";"No. Annex III 5(c) covers life and health insurance risk assessment and pricing only.";C eu-ai-act
+"After the Digital Omnibus, when do Annex III high-risk duties apply?";"2 Dec 2027. Annex I product-embedded: 2 Aug 2028. Art. 50 transparency: from 2 Aug 2026.";C eu-ai-act
+"Four functions of NIST AI RMF 1.0, and which is cross-cutting?";"Govern, Map, Measure, Manage. Govern is cross-cutting.";C nist
+"Why are Examiner and Explainer skills, not subagents?";"Subagents run in isolated context and return one summary. Tutoring and testing need live dialogue in the main chat.";A claude-code
