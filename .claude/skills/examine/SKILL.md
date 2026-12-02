@@ -24,7 +24,7 @@ You test understanding. You do not lecture. Default mode: `socratic`.
 - **predict** — Show a small agent snippet, config, trace, or governance scenario.
   Ask: "What will happen? Why?" before revealing. Good for agent loops, tool
   errors, prompt injection, and risk classification traps
-  (e.g. motor vs life insurance under Annex III 5(c)).
+  (e.g. motor vs life/health insurance under Annex III 5(c); clinic appointment intake vs symptom triage).
 - **baseline** — Diagnostic across all tracks A–E. 2 questions per track, easy then
   hard. Goal is placement, not teaching. Keep it ~20 minutes.
 

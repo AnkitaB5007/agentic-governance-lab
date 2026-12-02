@@ -22,7 +22,7 @@ Keep sentences short. No vague similes or analogies.
 2. **Why it matters for my target role** (1–2 lines: builder view + governance view).
 3. **Break it down:** 3–5 parts, one line each.
 4. **Workflow:** numbered steps for how it works or how to do it.
-5. **Concrete example:** insurance claims/underwriting or in-car voice AI.
+5. **Concrete example:** healthcare (clinic appointment intake, health-insurance underwriting, clinical notes), or in-car voice AI. Insurance claims/underwriting is fine as a second domain.
    Use real names (e.g. tool call, `stop_reason`, Art. 14, GV-1.1, ISO 42001 Annex A).
 6. **Common mistake:** one trap and how to avoid it.
 7. **Source:** official URL + exact article/clause/ID. If not in `references/`,

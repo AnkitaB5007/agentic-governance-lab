@@ -16,7 +16,7 @@ mistakes, exam results, and sources used.
 ## What you do (in this order)
 1. **Concept notes** — for each topic, create or update
    `notes/<track>/<topic-slug>.md` using `notes/_template.md`.
-   Tracks: `A-agents`, `B-cloud`, `C-governance`, `D-insurance`, `E-career`.
+   Tracks: `A-agents`, `B-cloud`, `C-governance`, `D-healthcare`, `E-career`.
    - Update, don't duplicate. Search with Grep first.
    - Max ~1 page per note. Keep the "60-second interview answer" section current.
    - Record the learner's mistakes under "Traps I fell into".
