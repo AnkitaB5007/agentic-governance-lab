@@ -7,28 +7,28 @@ Mermaid viewer (GitHub renders it).
 mindmap
   root((Build + Govern<br/>Agentic AI))
     A Agents
-      Agent loop & tool use [?]
+      Agent loop & tool use [L2]
       Context engineering [?]
       RAG with citations [?]
       MCP [?]
-      Multi-agent patterns [?]
+      Multi-agent patterns [L1]
       Agent SDK [?]
       Claude Code skills/subagents/hooks [?]
       Evals [?]
       Guardrails & HITL [?]
       Agent security [?]
     B Cloud
-      Docker [?]
+      Docker [L2]
       GitHub Actions [?]
       Azure Container Apps [?]
-      Identity & Key Vault [?]
+      Identity & Key Vault [L1]
       Observability [?]
     C Governance
       NIST AI RMF
         Govern Map Measure Manage [?]
         GenAI Profile 600-1 [?]
       EU AI Act
-        Roles & risk tiers [?]
+        Roles & risk tiers [L1]
         High-risk Art 9-15 [?]
         Art 50 & Omnibus dates [?]
       ISO 42001
@@ -37,9 +37,9 @@ mindmap
       Crosswalk [?]
       Fairness testing [?]
     D Insurance
-      Claims & FNOL [?]
+      Claims & FNOL [L1]
       Underwriting & pricing [?]
-      Proxy discrimination [?]
+      Proxy discrimination [L1]
     E Career
       Portfolio story [?]
       STAR bank [?]
