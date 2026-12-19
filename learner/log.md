@@ -39,3 +39,12 @@
 - Mistakes: (1) Called the monthly payment a "claim amount" (correct term: premium). (2) Orchestrator answer missed: orchestrator keeps control, subagents do not talk to each other, parallel vs sequential, human gate on payment. (3) Handoff example was a fixed chain (sequential pipeline, not runtime handoff). (4) Evaluator-optimizer example mixed routing with the quality loop; missed the "evaluator accepts" stop condition.
 - Note: earlier multi-agent sessions (before today) were lost and never filed. This entry rebuilds them from a recall test. Result: L2 overall (informal, no percentage).
 - Next step: Console API account + spend limit, then pair-mode hello_agent.py build (W1 plan, now ~1 week behind). NIST AI RMF moves to W2.
+
+## 2026-12-19 — Agent loop in code (hello_agent.py), flow-first
+- Duration: ~2 h (estimate)
+- Track(s): A (Agents & orchestration)
+- Artefacts: notes/A-agents/agent-loop.md (section "Tool use in code (flow)", traps added), notes/A-agents/hello-agent-flow.svg (flow diagram + code), projects/p1-clinic-intake/hello_agent.py (scaffold + learner's partial loop, not working yet), projects/p1-clinic-intake/requirements.txt, projects/p1-clinic-intake/.python-version, revision/flashcards.md (0022–0024), revision/anki.csv (3 rows), learner/skills-matrix.md (evidence note only). Done in main chat, not by clerk: CLAUDE.md Tutor persona section, commits 0bb7322 and merge befe703 pushed to origin/master.
+- Level: agent loop stays L2 (no /examine ran). L3 needs a working hello_agent.py.
+- Mistakes: (1) Hardcoded tool name `TOOL_FUNCS["get_policy"]` instead of block.name. (2) Hardcoded input instead of block.input. (3) Single `*` instead of `**` for keyword args. (4) One user message per tool_result instead of one message with a list after the loop. (5) Missing end_turn branch and final GuardTripped; timeout raise had no message. (6) Did not know who creates the tool_use block and who runs the tool; needed the flow before the code.
+- Note: pyenv setup used `pyenv virtualenv 3.13.5 claimpilot` and `pyenv local claimpilot` (writes .python-version). Environment selects automatically through shims, not a shell activate.
+- Next step: Answer three open check questions, one at a time: (a) On the last allowed turn the model asks for a tool. Run it or raise GuardTripped? Why? (b) How many items are in messages on send 3, with their roles? (c) Why does tool_result need tool_use_id? Then fix hello_agent.py (mistakes 1–5) and get it running for L3.

@@ -5,7 +5,7 @@ Levels: L1 Recognise · L2 Explain · L3 Apply · L4 Design · L5 Defend.
 
 | Track | Topic | Now | Target | Last tested | Evidence |
 |---|---|---|---|---|---|
-| A | LLM tool use & the agent loop | L2 | L4 | 2026-11-28 | baseline & socratic exams; [baseline](learner/assessments/2026-11-28-baseline.md), [socratic](learner/assessments/2026-11-28-agent-loop.md) |
+| A | LLM tool use & the agent loop | L2 | L4 | 2026-11-28 | baseline & socratic exams; [baseline](learner/assessments/2026-11-28-baseline.md), [socratic](learner/assessments/2026-11-28-agent-loop.md); build in progress 2026-12-19, not yet examined |
 | A | Context & prompt engineering, structured output | ? | L4 | | |
 | A | RAG (incl. citations over legal text) | ? | L4 | | |
 | A | MCP (servers, tools, resources) | ? | L4 | | |
