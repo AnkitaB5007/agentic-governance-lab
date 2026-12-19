@@ -10,7 +10,7 @@
 - Primary: **Hybrid architect** — builds agentic systems and governs them.
   Example titles: AI Governance Architect, Responsible/Agentic AI Engineer,
   GenAI & AI Governance Consultant.
-- Portfolio domain: **Insurance**, bridged from automotive voice AI.
+- Portfolio domain: **Healthcare** (clinic intake, health-insurance underwriting, healthcare AI compliance), bridged from in-car voice AI. Switched from insurance/automotive on 2026-12-02.
 - Timeline: ~20 weeks from 30 Nov 2026. Apply from week 17. Budget 8–12 h/week.
 
 ## Learning style
@@ -24,5 +24,5 @@
 | A Agents & orchestration | L1–L2 (RAG at L3) |
 | B Cloud & deployment (Azure) | L1–L2 |
 | C Governance (NIST, EU AI Act, ISO 42001) | L1 |
-| D Insurance domain | L1 |
+| D Healthcare & health-insurance domain | L1 |
 | E Career & interviews | L2 |

@@ -2,7 +2,7 @@
 
 | Folder | Project | Ship week |
 |---|---|---|
-| `p1-claimpilot/` | In-car voice → motor claim (FNOL) intake agent | W5 |
+| `p1-clinic-intake/` | ClinicIntake: clinic appointment-intake voice agent (admin only) | W5 |
 | `p2-underwriteguard/` | Multi-agent life/health underwriting assistant (synthetic data) | W10 |
 | `p3-complycopilot/` | Governance agent: classification + gap analysis with citations | W15 |
 | `p4-capstone/` | Governed Agent Platform + AIMS-lite pack | W18 |

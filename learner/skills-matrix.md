@@ -28,6 +28,7 @@ Levels: L1 Recognise · L2 Explain · L3 Apply · L4 Design · L5 Defend.
 | C | NIST AI RMF 1.0: Govern / Map / Measure / Manage | ? | L5 | | |
 | C | NIST AI 600-1 GenAI Profile (12 risks) | ? | L4 | | |
 | C | EU AI Act: roles, risk tiers, Art. 5 prohibitions | L1 | L5 | 2026-11-28 | baseline diagnostic; [assessment](learner/assessments/2026-11-28-baseline.md) |
+| C | EU AI Act: Annex III high-risk scope (Art. 6(2), 6(3), point 5(c)) | L1 (solid; L2 pending exam) | L5 | | taught 2026-12-02, not examined; [reference](references/eu-ai-act/annex-iii-scope.md), [note](notes/C-governance/eu-ai-act-annex-iii-scope.md) |
 | C | EU AI Act: high-risk duties Art. 9–15, Art. 26–27 (FRIA) | ? | L5 | | |
 | C | EU AI Act: Art. 50 transparency, GPAI, Omnibus timeline | ? | L4 | | |
 | C | GDPR ↔ EU AI Act interplay (DPIA Art. 35, Art. 22 automated decisions) | ? | L3 | | |
@@ -40,6 +41,9 @@ Levels: L1 Recognise · L2 Explain · L3 Apply · L4 Design · L5 Defend.
 | C | Fairness & bias testing | ? | L4 | | |
 | D | Insurance value chain: FNOL, claims, underwriting, pricing | L1 | L3 | 2026-11-28 | baseline diagnostic; [assessment](learner/assessments/2026-11-28-baseline.md) |
 | D | Insurance AI risks: proxy discrimination, explainability | L1 | L4 | 2026-11-28 | baseline diagnostic; [assessment](learner/assessments/2026-11-28-baseline.md) |
+| D | Healthcare value chain: clinic intake, scheduling, clinical documentation, health-insurance underwriting | ? | L3 | | domain switched 2026-12-02 |
+| D | Health data protection: GDPR Art. 9 special-category data | ? | L3 | | verify with /fetch-reference |
+| D | Healthcare AI boundaries: admin intake vs symptom triage vs medical-device software | ? | L4 | | verify with /fetch-reference |
 | E | Portfolio storytelling (README, demo, blog) | ? | L4 | | |
 | E | STAR story bank | ? | L5 | | |
 | E | Agent system-design interview | ? | L5 | | |

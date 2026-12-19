@@ -1,4 +1,4 @@
-"""hello_agent.py — minimal FNOL agent. v1: loop + code-enforced guards.
+"""hello_agent.py — minimal clinic-intake agent. v1: loop + code-enforced guards.
 
 Synthetic data only. API key comes from .env (git-ignored).
 Run:  python hello_agent.py            (normal)
@@ -19,53 +19,63 @@ MAX_ITERATIONS = 5   # hard cap on loop turns
 MAX_SECONDS = 30     # wall-clock timeout for the whole run
 
 SYSTEM = (
-    "You are a motor-claim intake assistant. Look up the policy first, "
-    "then create a first notice of loss (FNOL). Be brief."
+    "You are a clinic appointment-intake assistant. Admin only: never diagnose, "
+    "never give medical advice, never judge urgency. Check the calendar first, "
+    "then create an appointment request. Be brief."
 )
 
 # ---------- Synthetic data + tool implementations (boilerplate) ----------
-POLICIES = {
-    "POL-1001": {"holder": "Maria Keller", "cover": "comprehensive", "active": True},
-    "POL-1002": {"holder": "Tom Brandt", "cover": "third-party", "active": False},
+SLOTS = {
+    "2026-12-21": ["09:00", "10:30", "14:00"],
+    "2026-12-22": [],  # fully booked
 }
 
 TOOLS = [
     {
-        "name": "get_policy",
-        "description": "Look up a motor policy by its ID.",
+        "name": "check_calendar",
+        "description": "List free appointment slots for a date (YYYY-MM-DD).",
         "input_schema": {
             "type": "object",
-            "properties": {"policy_id": {"type": "string"}},
-            "required": ["policy_id"],
+            "properties": {"date": {"type": "string"}},
+            "required": ["date"],
         },
     },
     {
-        "name": "create_fnol",
-        "description": "Create a first notice of loss for an active policy.",
+        "name": "create_appointment_request",
+        "description": (
+            "Create an appointment request for the human receptionist queue. "
+            "Admin only: no diagnosis, no medical advice."
+        ),
         "input_schema": {
             "type": "object",
             "properties": {
-                "policy_id": {"type": "string"},
-                "incident_summary": {"type": "string"},
+                "patient_name": {"type": "string"},
+                "date": {"type": "string"},
+                "time": {"type": "string"},
+                "reason_category": {"type": "string"},
             },
-            "required": ["policy_id", "incident_summary"],
+            "required": ["patient_name", "date", "time", "reason_category"],
         },
     },
 ]
 
 
-def get_policy(policy_id: str) -> dict:
-    return POLICIES.get(policy_id, {"error": f"policy {policy_id} not found"})
+def check_calendar(date: str) -> dict:
+    return {"date": date, "free_slots": SLOTS.get(date, [])}
 
 
-def create_fnol(policy_id: str, incident_summary: str) -> dict:
-    policy = POLICIES.get(policy_id)
-    if not policy or not policy["active"]:
-        return {"error": "policy missing or inactive"}
-    return {"claim_id": f"FNOL-{policy_id[-4:]}", "status": "opened"}
+def create_appointment_request(
+    patient_name: str, date: str, time: str, reason_category: str
+) -> dict:
+    if time not in SLOTS.get(date, []):
+        return {"error": "slot not available"}
+    return {"request_id": f"REQ-{date[-2:]}{time[:2]}", "status": "queued_for_receptionist"}
 
 
-TOOL_FUNCS = {"get_policy": get_policy, "create_fnol": create_fnol}
+TOOL_FUNCS = {
+    "check_calendar": check_calendar,
+    "create_appointment_request": create_appointment_request,
+}
 
 
 class GuardTripped(Exception):
@@ -126,6 +136,6 @@ if __name__ == "__main__":
     # With a cap of 1, the 2-tool task cannot finish, so the cap must trip.
     cap = 1 if force else MAX_ITERATIONS
     try:
-        print(run_agent("Car hit a deer on A7. My policy is POL-1001. Open a claim.", cap))
+        print(run_agent("Hi, I am Maria Keller. I need a check-up on 2026-12-21 at 10:30.", cap))
     except GuardTripped as e:
         print(f"HARD STOP: {e}")
