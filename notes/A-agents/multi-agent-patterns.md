@@ -3,7 +3,7 @@ topic: Multi-agent patterns (orchestrator-subagents, handoff, evaluator-optimize
 track: A-agents
 level: L2
 updated: 2026-12-12
-source: TODO (no external source; session recall test, 2026-12-12)
+source: none (session recall test, 2026-12-12)
 ---
 
 # Multi-agent patterns
